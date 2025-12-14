@@ -1,0 +1,94 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Page background */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Form container */
+#weather-form {
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 14px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+    display: flex;
+    gap: 0.75rem;
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Location input */
+#location {
+    flex: 1;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    outline: none;
+}
+
+#location:focus {
+    border-color: #6c7cff;
+}
+
+/* Submit button */
+#submit-button {
+    padding: 0.75rem 1.25rem;
+    border-radius: 8px;
+    border: none;
+    background-color: #6c7cff;
+    color: #ffffff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+#submit-button:hover {
+    background-color: #5865e0;
+}
+
+#submit-button:active {
+    transform: scale(0.97);
+}
+
+/* Weather output */
+#weather-output {
+    margin-top: 1.5rem;
+    background: #ffffff;
+    width: 100%;
+    max-width: 400px;
+    padding: 1.5rem;
+    border-radius: 14px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+/* Output text */
+#weather-output h2 {
+    margin-bottom: 0.5rem;
+    color: #222;
+}
+
+#weather-output p {
+    margin: 0.3rem 0;
+    font-size: 1.1rem;
+    color: #444;
+}
+
+/* Weather icon */
+#weather-output img {
+    margin-top: 0.5rem;
+    width: 80px;
+    height: 80px;
+}
